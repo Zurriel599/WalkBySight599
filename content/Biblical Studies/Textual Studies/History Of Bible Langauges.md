@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-31T16:04:36.296Z
-modified: 2026-12-31T11:05:49
+modified: 2026-12-31T12:35:46
 ---
 
 God originally gave the Law and the Prophets in Hebrew. When I say Hebrew, that's not the Hebrew base you have in your Bible.
